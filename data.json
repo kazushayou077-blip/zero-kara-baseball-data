@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 473,
+  "members": 483,
   "players": [
     {
       "name": "管理人",
@@ -1585,6 +1585,42 @@
       "position": "内野手",
       "role": "",
       "username": "kazutakanakada"
+    },
+    {
+      "name": "minato",
+      "position": "",
+      "role": "",
+      "username": "minato.orix"
+    },
+    {
+      "name": "yuito",
+      "position": "ファースト",
+      "role": "",
+      "username": "yuito1__6"
+    },
+    {
+      "name": "yuga",
+      "position": "",
+      "role": "",
+      "username": "yuga68859"
+    },
+    {
+      "name": "ゆたぼん",
+      "position": "",
+      "role": "",
+      "username": "yy20121027"
+    },
+    {
+      "name": "HAYATE",
+      "position": "",
+      "role": "",
+      "username": "hayate078"
+    },
+    {
+      "name": "るあ",
+      "position": "",
+      "role": "",
+      "username": "shangyeruu"
     }
   ],
   "stage": "球団名決定・第2話公開中",
