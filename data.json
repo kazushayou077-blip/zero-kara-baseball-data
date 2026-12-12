@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 415,
+  "members": 422,
   "players": [
     {
       "name": "管理人",
@@ -1375,6 +1375,36 @@
       "position": "",
       "role": "",
       "username": "youta.1256"
+    },
+    {
+      "name": "りゅうしん",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "ryu1_016"
+    },
+    {
+      "name": "トッキー",
+      "position": "",
+      "role": "",
+      "username": "totsuki330"
+    },
+    {
+      "name": "みらん",
+      "position": "",
+      "role": "",
+      "username": "m_rch87"
+    },
+    {
+      "name": "ゆうひ",
+      "position": "",
+      "role": "",
+      "username": "k.yuh79"
+    },
+    {
+      "name": "K.yusei311",
+      "position": "ショート",
+      "role": "",
+      "username": "k.yusei311"
     }
   ],
   "stage": "球団名決定・第2話公開中",
