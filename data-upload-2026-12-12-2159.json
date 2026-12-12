@@ -1,0 +1,974 @@
+{
+  "day": 1,
+  "members": 280,
+  "players": [
+    {
+      "name": "管理人",
+      "position": "セカンド",
+      "role": "",
+      "username": "kakutounk"
+    },
+    {
+      "name": "るいと",
+      "position": "",
+      "role": "",
+      "username": "ruitobaseball"
+    },
+    {
+      "name": "うに",
+      "position": "",
+      "role": "",
+      "username": "uni-123456"
+    },
+    {
+      "name": "たかや",
+      "position": "",
+      "role": "",
+      "username": "takaya-07"
+    },
+    {
+      "name": "あさひ",
+      "position": "",
+      "role": "",
+      "username": "asahi-base"
+    },
+    {
+      "name": "うみ",
+      "position": "",
+      "role": "",
+      "username": "umi-base"
+    },
+    {
+      "name": "らい",
+      "position": "",
+      "role": "",
+      "username": "rai-777"
+    },
+    {
+      "name": "ゆう",
+      "position": "",
+      "role": "",
+      "username": "yuu-07"
+    },
+    {
+      "name": "かあふ",
+      "position": "バッター",
+      "role": "",
+      "username": "kaahu55"
+    },
+    {
+      "name": "けいた",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "keitakeita1026"
+    },
+    {
+      "name": "おれ",
+      "position": "センター",
+      "role": "",
+      "username": "takerukun.2013._.825"
+    },
+    {
+      "name": "poohsan11",
+      "position": "ショート",
+      "role": "",
+      "username": "poohsan.1133"
+    },
+    {
+      "name": "りおと",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "rioto1014"
+    },
+    {
+      "name": "sousuke",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "so__.u15"
+    },
+    {
+      "name": "るいと",
+      "position": "",
+      "role": "",
+      "username": "senoruito"
+    },
+    {
+      "name": "MB",
+      "position": "",
+      "role": "",
+      "username": "mahat7614"
+    },
+    {
+      "name": "AK",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "ak905941"
+    },
+    {
+      "name": "masanori30262805",
+      "position": "バッター",
+      "role": "",
+      "username": "masanori30262805"
+    },
+    {
+      "name": "tajaj_ajaja",
+      "position": "ファースト",
+      "role": "",
+      "username": "tajaj_ajaja"
+    },
+    {
+      "name": "中山拓哉",
+      "position": "ショート",
+      "role": "",
+      "username": "nakataku1189"
+    },
+    {
+      "name": "Redblueboy14",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "redblueboy14"
+    },
+    {
+      "name": "クロミ",
+      "position": "",
+      "role": "",
+      "username": "kuromi212121"
+    },
+    {
+      "name": "中園 真奈美",
+      "position": "",
+      "role": "",
+      "username": "kaito_mao_love"
+    },
+    {
+      "name": "さとし",
+      "position": "ライト",
+      "role": "",
+      "username": "tos9969"
+    },
+    {
+      "name": "リク",
+      "position": "",
+      "role": "",
+      "username": "riku907833"
+    },
+    {
+      "name": "syou",
+      "position": "",
+      "role": "",
+      "username": "syou_nisii"
+    },
+    {
+      "name": "Hinato",
+      "position": "",
+      "role": "",
+      "username": "hinato.y0901"
+    },
+    {
+      "name": "らいむ",
+      "position": "",
+      "role": "",
+      "username": "l13e_114514"
+    },
+    {
+      "name": "Yoshinori Wada",
+      "position": "",
+      "role": "",
+      "username": "yoshi3_ball9"
+    },
+    {
+      "name": "r_n",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "r_n1923"
+    },
+    {
+      "name": "祐輝",
+      "position": "",
+      "role": "",
+      "username": "yu11_ki02"
+    },
+    {
+      "name": "REN",
+      "position": "",
+      "role": "",
+      "username": "ren16475"
+    },
+    {
+      "name": "比　嘉　　咲　斗",
+      "position": "",
+      "role": "",
+      "username": "sakito.h"
+    },
+    {
+      "name": "haruto #10",
+      "position": "",
+      "role": "",
+      "username": "ha.ruto7168"
+    },
+    {
+      "name": "松林 泰毅/Taki Matsubayashi",
+      "position": "",
+      "role": "",
+      "username": "tm_535353"
+    },
+    {
+      "name": "さく",
+      "position": "",
+      "role": "",
+      "username": "sakusaku.pennginn"
+    },
+    {
+      "name": "翼（날개）",
+      "position": "",
+      "role": "",
+      "username": "tubasaaaaaa_118"
+    },
+    {
+      "name": "岩田拓樹",
+      "position": "",
+      "role": "",
+      "username": "yantiantashu16"
+    },
+    {
+      "name": "平賀",
+      "position": "",
+      "role": "",
+      "username": "y._htd51033"
+    },
+    {
+      "name": "Yu",
+      "position": "",
+      "role": "",
+      "username": "y_u.1010"
+    },
+    {
+      "name": "たいせい",
+      "position": "",
+      "role": "",
+      "username": "taisei00505"
+    },
+    {
+      "name": "naka",
+      "position": "",
+      "role": "",
+      "username": "nakasou0607"
+    },
+    {
+      "name": "金　木　奏　磨",
+      "position": "",
+      "role": "",
+      "username": "kane62souma"
+    },
+    {
+      "name": "北野",
+      "position": "",
+      "role": "",
+      "username": "hinata.50.29"
+    },
+    {
+      "name": "一樹",
+      "position": "",
+      "role": "",
+      "username": "itsu.ki941"
+    },
+    {
+      "name": "髙村 陽仁",
+      "position": "",
+      "role": "",
+      "username": "5hap__"
+    },
+    {
+      "name": "はるとだよ",
+      "position": "ショート",
+      "role": "",
+      "username": "haruto353555"
+    },
+    {
+      "name": "りょうすけ",
+      "position": "",
+      "role": "",
+      "username": "ryotyan.1755"
+    },
+    {
+      "name": "蓮人",
+      "position": "",
+      "role": "",
+      "username": "llento_12"
+    },
+    {
+      "name": "康心",
+      "position": "",
+      "role": "",
+      "username": "koushin_1007"
+    },
+    {
+      "name": "まーちん",
+      "position": "レフト",
+      "role": "",
+      "username": "otin_tin114514"
+    },
+    {
+      "name": "龍音",
+      "position": "",
+      "role": "",
+      "username": "523_ryu"
+    },
+    {
+      "name": "大貫  凌駕/Ohnuki.ryoga",
+      "position": "",
+      "role": "",
+      "username": "oryo_ga"
+    },
+    {
+      "name": "あっきい(楽天ファン)",
+      "position": "",
+      "role": "",
+      "username": "kuon0919"
+    },
+    {
+      "name": "さかさい",
+      "position": "",
+      "role": "",
+      "username": "sakasai721"
+    },
+    {
+      "name": "kaito",
+      "position": "",
+      "role": "",
+      "username": "kaito112013"
+    },
+    {
+      "name": "masay",
+      "position": "",
+      "role": "",
+      "username": "masay3684"
+    },
+    {
+      "name": "Junya",
+      "position": "セカンド",
+      "role": "",
+      "username": "junya4946"
+    },
+    {
+      "name": "禮",
+      "position": "",
+      "role": "",
+      "username": "reimasuda119"
+    },
+    {
+      "name": "アベベ",
+      "position": "",
+      "role": "",
+      "username": "kamesan123456"
+    },
+    {
+      "name": "陸斗",
+      "position": "",
+      "role": "",
+      "username": "hon_riku1219"
+    },
+    {
+      "name": "るい",
+      "position": "",
+      "role": "",
+      "username": "rui2013717"
+    },
+    {
+      "name": "朋生",
+      "position": "",
+      "role": "",
+      "username": "tomokigo0912"
+    },
+    {
+      "name": "あーる",
+      "position": "",
+      "role": "",
+      "username": "ryotarou_hirakawa0616"
+    },
+    {
+      "name": "kaya.kuwano",
+      "position": "",
+      "role": "",
+      "username": "kaya.kuwano"
+    },
+    {
+      "name": "Ayato#2",
+      "position": "",
+      "role": "",
+      "username": "octopuses2026"
+    },
+    {
+      "name": "y89322",
+      "position": "",
+      "role": "",
+      "username": "y89322"
+    },
+    {
+      "name": "MITO",
+      "position": "",
+      "role": "",
+      "username": "mito._.58167"
+    },
+    {
+      "name": "のぐちらい",
+      "position": "",
+      "role": "",
+      "username": "raim_ugiofd"
+    },
+    {
+      "name": "ハルト",
+      "position": "",
+      "role": "",
+      "username": "haruto.sado"
+    },
+    {
+      "name": "taiki141414",
+      "position": "",
+      "role": "",
+      "username": "taiki_141414"
+    },
+    {
+      "name": "楽斗",
+      "position": "",
+      "role": "",
+      "username": "ride10_25"
+    },
+    {
+      "name": "すばる",
+      "position": "",
+      "role": "",
+      "username": "sb_18.r"
+    },
+    {
+      "name": "雄汰",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "yvx.ta4"
+    },
+    {
+      "name": "sho.go0907",
+      "position": "",
+      "role": "",
+      "username": "sho.go0907"
+    },
+    {
+      "name": "つばさ",
+      "position": "ライト",
+      "role": "",
+      "username": "mameta.0524"
+    },
+    {
+      "name": "kengo.w",
+      "position": "二刀流",
+      "role": "",
+      "username": "kengo_611"
+    },
+    {
+      "name": "Le Huyy",
+      "position": "",
+      "role": "",
+      "username": "lehuyy325"
+    },
+    {
+      "name": "松下泰士",
+      "position": "",
+      "role": "",
+      "username": "songxiataishi6"
+    },
+    {
+      "name": "atnjpgad",
+      "position": "",
+      "role": "",
+      "username": "atnjpgad"
+    },
+    {
+      "name": "ハム⭐︎スター",
+      "position": "",
+      "role": "",
+      "username": "naixumeizuobo"
+    },
+    {
+      "name": "kazu",
+      "position": "",
+      "role": "",
+      "username": "kazuaki_0506"
+    },
+    {
+      "name": "ゆら",
+      "position": "",
+      "role": "",
+      "username": "ahdkwodjewjfjdkw333"
+    },
+    {
+      "name": "海智",
+      "position": "",
+      "role": "",
+      "username": "kaichi_415"
+    },
+    {
+      "name": "ゆうと",
+      "position": "",
+      "role": "",
+      "username": "yuuto20121226"
+    },
+    {
+      "name": "るい",
+      "position": "",
+      "role": "",
+      "username": "ru_im07"
+    },
+    {
+      "name": "ぐち",
+      "position": "",
+      "role": "",
+      "username": "yama.guchi.8653"
+    },
+    {
+      "name": "kota",
+      "position": "",
+      "role": "",
+      "username": "kk_ota00718"
+    },
+    {
+      "name": "Hirohiro",
+      "position": "",
+      "role": "",
+      "username": "nihon_no_4ban"
+    },
+    {
+      "name": "teruma.2013.0204",
+      "position": "",
+      "role": "",
+      "username": "teruma.2013.0204"
+    },
+    {
+      "name": "漣",
+      "position": "",
+      "role": "",
+      "username": "i.ren0809"
+    },
+    {
+      "name": "桔平",
+      "position": "",
+      "role": "",
+      "username": "kippei_t24"
+    },
+    {
+      "name": "渡邊一輝",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "wata_1014"
+    },
+    {
+      "name": "Daiki324",
+      "position": "",
+      "role": "",
+      "username": "y.daiki.0324"
+    },
+    {
+      "name": "yuuto0715",
+      "position": "",
+      "role": "",
+      "username": "i.yuuto715"
+    },
+    {
+      "name": "あつき",
+      "position": "ライト",
+      "role": "",
+      "username": "atsu131220ki"
+    },
+    {
+      "name": "大典",
+      "position": "",
+      "role": "",
+      "username": "k.ohsuke_0724"
+    },
+    {
+      "name": "安念",
+      "position": "",
+      "role": "",
+      "username": "ai.a7806"
+    },
+    {
+      "name": "きら",
+      "position": "",
+      "role": "",
+      "username": "petal0805"
+    },
+    {
+      "name": "Y.K",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "y.k1055"
+    },
+    {
+      "name": "心愛",
+      "position": "",
+      "role": "",
+      "username": "oy_3k6a"
+    },
+    {
+      "name": "こう",
+      "position": "",
+      "role": "",
+      "username": "lx0_san.s2"
+    },
+    {
+      "name": "翔平",
+      "position": "",
+      "role": "",
+      "username": "sho.w97"
+    },
+    {
+      "name": "せお",
+      "position": "",
+      "role": "",
+      "username": "seo53235"
+    },
+    {
+      "name": "そーき🐬🫧🪼",
+      "position": "ショート",
+      "role": "",
+      "username": "nishio_10825"
+    },
+    {
+      "name": "いっしん",
+      "position": "",
+      "role": "",
+      "username": "luvn_ox.428"
+    },
+    {
+      "name": "ふうが",
+      "position": "",
+      "role": "",
+      "username": "f11ga9"
+    },
+    {
+      "name": "日向",
+      "position": "",
+      "role": "",
+      "username": "m_hinata22"
+    },
+    {
+      "name": "うーぴー",
+      "position": "",
+      "role": "",
+      "username": "woopee4024"
+    },
+    {
+      "name": "イェイニキ",
+      "position": "",
+      "role": "",
+      "username": "ieiniki"
+    },
+    {
+      "name": "あいり",
+      "position": "",
+      "role": "",
+      "username": "aili74699"
+    },
+    {
+      "name": "ぎんじろう",
+      "position": "",
+      "role": "",
+      "username": "ginjiro413"
+    },
+    {
+      "name": "おまめ🎺",
+      "position": "",
+      "role": "",
+      "username": "mameo6714"
+    },
+    {
+      "name": "おがわ",
+      "position": "",
+      "role": "",
+      "username": "ogw.0407"
+    },
+    {
+      "name": "サバンナrx-7",
+      "position": "",
+      "role": "",
+      "username": "taiseiizuoka"
+    },
+    {
+      "name": "湊音",
+      "position": "",
+      "role": "",
+      "username": "minato2_9"
+    },
+    {
+      "name": "らいき",
+      "position": "",
+      "role": "",
+      "username": "raik.i0814"
+    },
+    {
+      "name": "丸笹",
+      "position": "",
+      "role": "",
+      "username": "marusasa.02526"
+    },
+    {
+      "name": "S",
+      "position": "",
+      "role": "",
+      "username": "syumai1587"
+    },
+    {
+      "name": "龍  之  介",
+      "position": "",
+      "role": "",
+      "username": "ryu.a.0727"
+    },
+    {
+      "name": "結人",
+      "position": "",
+      "role": "",
+      "username": "yuito7997"
+    },
+    {
+      "name": "soma",
+      "position": "",
+      "role": "",
+      "username": "s0_m0.x0511"
+    },
+    {
+      "name": "晃生",
+      "position": "サード",
+      "role": "",
+      "username": "kooooooooooooooseeeeeeeeeeeeee"
+    },
+    {
+      "name": "つかさ",
+      "position": "",
+      "role": "",
+      "username": "tsukasa_04144"
+    },
+    {
+      "name": "toshi",
+      "position": "",
+      "role": "",
+      "username": "30v_t"
+    },
+    {
+      "name": "りくと",
+      "position": "",
+      "role": "",
+      "username": "rikut_o515"
+    },
+    {
+      "name": "けいすけ",
+      "position": "",
+      "role": "",
+      "username": "k_0911h"
+    },
+    {
+      "name": "Ｔａｉｓｅｉ",
+      "position": "",
+      "role": "",
+      "username": "zuomudacheng68"
+    },
+    {
+      "name": "颯介",
+      "position": "",
+      "role": "",
+      "username": "sou_suke0522"
+    },
+    {
+      "name": "こういち",
+      "position": "",
+      "role": "",
+      "username": "a.koichi.okmr"
+    },
+    {
+      "name": "みぃずぅさん",
+      "position": "",
+      "role": "",
+      "username": "miiiiiizuuu0525"
+    },
+    {
+      "name": "孝河",
+      "position": "",
+      "role": "",
+      "username": "kouga5678"
+    },
+    {
+      "name": "だい",
+      "position": "",
+      "role": "",
+      "username": "daito16770"
+    },
+    {
+      "name": "心温(しおん）",
+      "position": "",
+      "role": "",
+      "username": "shion.ts1212"
+    },
+    {
+      "name": "せいせい",
+      "position": "",
+      "role": "",
+      "username": "seisei1227"
+    },
+    {
+      "name": "Taiga",
+      "position": "",
+      "role": "",
+      "username": "y.taiga37"
+    },
+    {
+      "name": "糸翔",
+      "position": "",
+      "role": "",
+      "username": "1to_fuka_11_14"
+    },
+    {
+      "name": "りょう",
+      "position": "",
+      "role": "",
+      "username": "ryokane23"
+    },
+    {
+      "name": "たる",
+      "position": "",
+      "role": "",
+      "username": "tarumizu_26_"
+    },
+    {
+      "name": "mahiro",
+      "position": "",
+      "role": "",
+      "username": "ma080503"
+    },
+    {
+      "name": "ゆうと",
+      "position": "",
+      "role": "",
+      "username": "tsubo_1002"
+    },
+    {
+      "name": "aoba",
+      "position": "",
+      "role": "",
+      "username": "ao729kojima"
+    },
+    {
+      "name": "かとうしょうた",
+      "position": "",
+      "role": "",
+      "username": "katoushiyouta8"
+    },
+    {
+      "name": "ひでとら",
+      "position": "",
+      "role": "",
+      "username": "to.ra4586"
+    },
+    {
+      "name": "西　元　気",
+      "position": "ライト",
+      "role": "",
+      "username": "gen._.ki"
+    },
+    {
+      "name": "海陽",
+      "position": "",
+      "role": "",
+      "username": "bakaiyo_0907"
+    },
+    {
+      "name": "Taiki Yoshida",
+      "position": "",
+      "role": "",
+      "username": "t.yoppi_0309"
+    },
+    {
+      "name": "あやと",
+      "position": "",
+      "role": "",
+      "username": "ayato25521"
+    },
+    {
+      "name": "空　 翔",
+      "position": "",
+      "role": "",
+      "username": "___s0ra._33.21"
+    },
+    {
+      "name": "かい🏀☘️",
+      "position": "",
+      "role": "",
+      "username": "kai_20140114"
+    },
+    {
+      "name": "syouma",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "syouma551"
+    },
+    {
+      "name": "𝓜♡",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "krsmk86"
+    },
+    {
+      "name": "しょうご",
+      "position": "",
+      "role": "",
+      "username": "shogo_s1229"
+    },
+    {
+      "name": "山崎颯斗",
+      "position": "",
+      "role": "",
+      "username": "kingsu3813"
+    },
+    {
+      "name": "颯",
+      "position": "",
+      "role": "",
+      "username": "souichida4"
+    },
+    {
+      "name": "yamato_o701",
+      "position": "",
+      "role": "",
+      "username": "yamat_o701"
+    },
+    {
+      "name": "野球大好き　#10⚾️",
+      "position": "",
+      "role": "",
+      "username": "yru20140625"
+    },
+    {
+      "name": "𝕐𝕠𝕦𝕥𝕒",
+      "position": "",
+      "role": "",
+      "username": "y0uta.000"
+    },
+    {
+      "name": "ばか、かずま",
+      "position": "",
+      "role": "",
+      "username": "jitian1891"
+    },
+    {
+      "name": "みつよし",
+      "position": "",
+      "role": "",
+      "username": "dubianguangxiang"
+    },
+    {
+      "name": "Minato",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "mina.to.kanakana"
+    }
+  ],
+  "stage": "球団名決定・第2話公開中",
+  "supportPoints": 0
+}
