@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 449,
+  "members": 450,
   "players": [
     {
       "name": "管理人",
@@ -1507,6 +1507,12 @@
       "position": "外野手",
       "role": "",
       "username": "singo0408_speed"
+    },
+    {
+      "name": "金井和玖",
+      "position": "",
+      "role": "",
+      "username": "wakukun_0716"
     }
   ],
   "stage": "球団名決定・第2話公開中",
