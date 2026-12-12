@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 411,
+  "members": 415,
   "players": [
     {
       "name": "管理人",
@@ -1351,6 +1351,30 @@
       "position": "レフト",
       "role": "",
       "username": "sota_ballet1227"
+    },
+    {
+      "name": "くおん",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "kuon2799"
+    },
+    {
+      "name": "まつはる",
+      "position": "セカンド",
+      "role": "",
+      "username": "matsu_haru1004"
+    },
+    {
+      "name": "K   Kuta",
+      "position": "",
+      "role": "",
+      "username": "ksky1217"
+    },
+    {
+      "name": "よーた",
+      "position": "",
+      "role": "",
+      "username": "youta.1256"
     }
   ],
   "stage": "球団名決定・第2話公開中",
