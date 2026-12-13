@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 771,
+  "members": 775,
   "players": [
     {
       "name": "管理人",
@@ -2523,10 +2523,22 @@
       "username": "sashiko.takamina.yoko"
     },
     {
-      "name": "おうたろう",
+      "name": "こうだい",
       "position": "",
       "role": "",
-      "username": "o___x.08"
+      "username": "lx.zke"
+    },
+    {
+      "name": "BTTB inc. KATSUMATA",
+      "position": "",
+      "role": "",
+      "username": "bttb_inc"
+    },
+    {
+      "name": "kaikun15223",
+      "position": "",
+      "role": "",
+      "username": "kaikun15223"
     }
   ],
   "stage": "球団名決定・第2話公開中",
