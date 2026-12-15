@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 964,
+  "members": 966,
   "players": [
     {
       "name": "管理人",
@@ -5629,6 +5629,12 @@
       "position": "外野手",
       "role": "",
       "username": "kurouba112712"
+    },
+    {
+      "name": "カープ好き",
+      "position": "",
+      "role": "",
+      "username": "oreoreo1002"
     }
   ],
   "stage": "球団名決定・第2話公開中",
