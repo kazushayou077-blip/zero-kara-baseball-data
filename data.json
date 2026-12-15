@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 1000,
+  "members": 1001,
   "players": [
     {
       "name": "管理人",
@@ -5797,6 +5797,18 @@
       "position": "",
       "role": "",
       "username": "takoyaki_0627_k.t"
+    },
+    {
+      "name": "恋ヶ原健太",
+      "position": "セカンド",
+      "role": "",
+      "username": "koigahara5529"
+    },
+    {
+      "name": "松永勇気",
+      "position": "ピッチャー",
+      "role": "",
+      "username": "matunaga431"
     }
   ],
   "stage": "球団名決定・第2話公開中",
