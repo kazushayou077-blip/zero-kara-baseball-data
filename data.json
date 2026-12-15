@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 1001,
+  "members": 1012,
   "players": [
     {
       "name": "管理人",
@@ -5809,6 +5809,60 @@
       "position": "ピッチャー",
       "role": "",
       "username": "matunaga431"
+    },
+    {
+      "name": "空弥",
+      "position": "",
+      "role": "",
+      "username": "kuuya_o9898.sugichan1"
+    },
+    {
+      "name": "元気",
+      "position": "",
+      "role": "",
+      "username": "tk.genkit1007"
+    },
+    {
+      "name": "うしんぼう",
+      "position": "",
+      "role": "",
+      "username": "usi_kappa"
+    },
+    {
+      "name": "エース",
+      "position": "ファースト",
+      "role": "",
+      "username": "shou0.2"
+    },
+    {
+      "name": "れんたの野球",
+      "position": "サード",
+      "role": "",
+      "username": "renta_yakyu"
+    },
+    {
+      "name": "結都",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "yuito130707"
+    },
+    {
+      "name": "ri_ki_to929",
+      "position": "",
+      "role": "",
+      "username": "ri_ki_to929"
+    },
+    {
+      "name": "aruto",
+      "position": "",
+      "role": "",
+      "username": "aruto1105"
+    },
+    {
+      "name": "ゆうせい⚾️サブ垢",
+      "position": "キャッチャー",
+      "role": "",
+      "username": "sub_4433"
     }
   ],
   "stage": "球団名決定・第2話公開中",
