@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 1205,
+ "members": 1206,
  "players": [
   {
    "name": "管理人",
@@ -6679,6 +6679,12 @@
    "position": "ピッチャー",
    "role": "",
    "username": "mitsu052928"
+  },
+  {
+   "name": "genji.n_1",
+   "position": "",
+   "role": "",
+   "username": "genji.n_1"
   }
  ],
  "stage": "球団名決定・第2話公開中",
