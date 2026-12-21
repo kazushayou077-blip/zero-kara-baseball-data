@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 2263,
+  "members": 2264,
   "players": [
     {
       "name": "管理人",
@@ -10807,6 +10807,12 @@
       "position": "ショート",
       "role": "",
       "username": "koyo.kaji"
+    },
+    {
+      "name": "aosi",
+      "position": "",
+      "role": "",
+      "username": "aosi_oosiro"
     }
   ],
   "stage": "球団名決定・第2話公開中",
