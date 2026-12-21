@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 2103,
+  "members": 2104,
   "players": [
     {
       "name": "管理人",
@@ -10219,6 +10219,12 @@
       "position": "ピッチャー",
       "role": "",
       "username": "kei041117wataraidaisuki"
+    },
+    {
+      "name": "Tatsuki",
+      "position": "",
+      "role": "",
+      "username": "tatsuki85552"
     }
   ],
   "stage": "球団名決定・第2話公開中",
