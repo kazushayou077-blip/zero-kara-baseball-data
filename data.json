@@ -1,6 +1,6 @@
 {
   "day": 1,
-  "members": 2378,
+  "members": 2379,
   "players": [
     {
       "name": "管理人",
@@ -11293,6 +11293,12 @@
       "position": "キャッチャー",
       "role": "",
       "username": "sousuke32737"
+    },
+    {
+      "name": "kaito",
+      "position": "",
+      "role": "",
+      "username": "kaito16721"
     }
   ],
   "stage": "球団名決定・第2話公開中",
