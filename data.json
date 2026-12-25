@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2600,
+ "members": 2603,
  "players": [
   {
    "name": "管理人",
@@ -12856,6 +12856,24 @@
   {
    "name": "ｵｰｼｬﾝ",
    "username": "jingshangwangjun",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "堀川スポーツ",
+   "username": "egwaga5",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "前貴紀",
+   "username": "qianguiji6",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "吏桜",
+   "username": "r.kato23",
    "position": "",
    "role": ""
   }
