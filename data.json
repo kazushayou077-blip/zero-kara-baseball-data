@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2596,
+ "members": 2598,
  "players": [
   {
    "name": "管理人",
@@ -12832,6 +12832,12 @@
   {
    "name": "コアラ",
    "username": "yellow.koala_",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "佐々木煌弥",
+   "username": "20081226kouya",
    "position": "",
    "role": ""
   }
