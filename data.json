@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2607,
+ "members": 2609,
  "players": [
   {
    "name": "管理人",
@@ -12886,6 +12886,12 @@
   {
    "name": "明樂優輝",
    "username": "2_akrxoz",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "saku",
+   "username": "saku20403",
    "position": "",
    "role": ""
   }
