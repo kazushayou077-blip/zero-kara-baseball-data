@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2598,
+ "members": 2599,
  "players": [
   {
    "name": "管理人",
@@ -12838,6 +12838,12 @@
   {
    "name": "佐々木煌弥",
    "username": "20081226kouya",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "まきを🌱",
+   "username": "lgm_makiwo0625",
    "position": "",
    "role": ""
   }
