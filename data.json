@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2624,
+ "members": 2627,
  "players": [
   {
    "name": "管理人",
@@ -12934,6 +12934,12 @@
   {
    "name": "こうしろう",
    "username": "kyouzyurou_87677269",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "りゅ",
+   "username": "ryuryu.des",
    "position": "",
    "role": ""
   }
