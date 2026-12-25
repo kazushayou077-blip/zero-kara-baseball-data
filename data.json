@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2604,
+ "members": 2605,
  "players": [
   {
    "name": "管理人",
@@ -12880,6 +12880,12 @@
   {
    "name": "Keito",
    "username": "keito_2025",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "明樂優輝",
+   "username": "2_akrxoz",
    "position": "",
    "role": ""
   }
