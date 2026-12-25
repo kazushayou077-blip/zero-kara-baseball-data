@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2616,
+ "members": 2621,
  "players": [
   {
    "name": "管理人",
@@ -12916,6 +12916,12 @@
   {
    "name": "まっちゃん",
    "username": "matsuchiyan4340",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "kiyoshirospider",
+   "username": "kiyoshirospider",
    "position": "",
    "role": ""
   }
