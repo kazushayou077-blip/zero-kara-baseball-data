@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2599,
+ "members": 2600,
  "players": [
   {
    "name": "管理人",
@@ -12844,6 +12844,12 @@
   {
    "name": "まきを🌱",
    "username": "lgm_makiwo0625",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "啓人",
+   "username": "hirooooo_to56",
    "position": "",
    "role": ""
   }
