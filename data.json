@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2642,
+ "members": 2646,
  "players": [
   {
    "name": "管理人",
@@ -13025,6 +13025,12 @@
    "name": "s.f.1112",
    "username": "s.f.1112",
    "position": "ファースト",
+   "role": ""
+  },
+  {
+   "name": "sy_0ma1013",
+   "username": "sy_0ma1013",
+   "position": "",
    "role": ""
   }
  ],
