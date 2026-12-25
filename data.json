@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2609,
+ "members": 2612,
  "players": [
   {
    "name": "管理人",
@@ -12892,6 +12892,12 @@
   {
    "name": "saku",
    "username": "saku20403",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "IORI__POWER",
+   "username": "iori__power",
    "position": "",
    "role": ""
   }
