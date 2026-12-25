@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2603,
+ "members": 2604,
  "players": [
   {
    "name": "管理人",
@@ -12874,6 +12874,12 @@
   {
    "name": "吏桜",
    "username": "r.kato23",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Keito",
+   "username": "keito_2025",
    "position": "",
    "role": ""
   }
