@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2760,
+ "members": 2762,
  "players": [
   {
    "name": "管理人",
@@ -13372,6 +13372,12 @@
   {
    "name": "颯　士",
    "username": "ha.yato.0614",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "2_baki578",
+   "username": "tu.tu46.10",
    "position": "",
    "role": ""
   }
