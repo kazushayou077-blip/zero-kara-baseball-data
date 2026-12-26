@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2742,
+ "members": 2746,
  "players": [
   {
    "name": "管理人",
@@ -13324,6 +13324,12 @@
   {
    "name": "金沢  賢一朗",
    "username": "ken.o422",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ゆーた",
+   "username": "yu_ta1017",
    "position": "",
    "role": ""
   }
