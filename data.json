@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2767,
+ "members": 2768,
  "players": [
   {
    "name": "管理人",
@@ -13402,6 +13402,12 @@
   {
    "name": "nkenbou109",
    "username": "nkenbou109",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Alex",
+   "username": "alex_asato",
    "position": "",
    "role": ""
   }
