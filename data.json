@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2773,
+ "members": 2776,
  "players": [
   {
    "name": "管理人",
@@ -13444,6 +13444,18 @@
   {
    "name": "tomoya",
    "username": "tmy._od512",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "KOH-KOH",
+   "username": "kou04kou",
+   "position": "キャッチャー",
+   "role": ""
+  },
+  {
+   "name": "萬田勝尉",
+   "username": "wantianshengwei",
    "position": "",
    "role": ""
   }
