@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2752,
+ "members": 2753,
  "players": [
   {
    "name": "管理人",
@@ -13349,6 +13349,12 @@
    "name": "mi.na.to.725",
    "username": "mi.na.to.725",
    "position": "",
+   "role": ""
+  },
+  {
+   "name": "tabata.kazuya",
+   "username": "tabata.kazuya",
+   "position": "キャッチャー",
    "role": ""
   }
  ],
