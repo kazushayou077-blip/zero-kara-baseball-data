@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2730,
+ "members": 2733,
  "players": [
   {
    "name": "管理人",
@@ -13288,6 +13288,12 @@
   {
    "name": "桜大",
    "username": "tkv1969",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "けんと⚾",
+   "username": "kennto_dayo",
    "position": "",
    "role": ""
   }
