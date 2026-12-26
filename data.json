@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2756,
+ "members": 2757,
  "players": [
   {
    "name": "管理人",
@@ -13366,6 +13366,12 @@
   {
    "name": "KSK",
    "username": "ryo_kou.0_",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "颯　士",
+   "username": "ha.yato.0614",
    "position": "",
    "role": ""
   }
