@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2740,
+ "members": 2742,
  "players": [
   {
    "name": "管理人",
@@ -13318,6 +13318,12 @@
   {
    "name": "けっけ",
    "username": "kekke1227",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "金沢  賢一朗",
+   "username": "ken.o422",
    "position": "",
    "role": ""
   }
