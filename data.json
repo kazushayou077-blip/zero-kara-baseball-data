@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2664,
+ "members": 2667,
  "players": [
   {
    "name": "管理人",
@@ -13078,6 +13078,12 @@
   {
    "name": "りょうは",
    "username": "ryoha0210",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "sosuke🛹",
+   "username": "sk8._morikawa",
    "position": "",
    "role": ""
   }
