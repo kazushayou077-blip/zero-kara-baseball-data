@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2687,
+ "members": 2690,
  "players": [
   {
    "name": "管理人",
@@ -13150,6 +13150,12 @@
   {
    "name": "佑眞",
    "username": "yushin201308271317",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "銀仁",
+   "username": "koyama1.05",
    "position": "",
    "role": ""
   }
