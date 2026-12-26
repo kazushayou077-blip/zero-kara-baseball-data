@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2718,
+ "members": 2722,
  "players": [
   {
    "name": "管理人",
@@ -13264,6 +13264,12 @@
   {
    "name": "nakata jin",
    "username": "nakata5510",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "彪河",
+   "username": "h_uta1012",
    "position": "",
    "role": ""
   }
