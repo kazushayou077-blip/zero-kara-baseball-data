@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2792,
+ "members": 2793,
  "players": [
   {
    "name": "管理人",
@@ -13594,6 +13594,12 @@
   {
    "name": "そーと",
    "username": "sto63342",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yota_072807",
+   "username": "yota_072807",
    "position": "",
    "role": ""
   }
