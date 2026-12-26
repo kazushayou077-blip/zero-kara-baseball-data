@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2780,
+ "members": 2779,
  "players": [
   {
    "name": "管理人",
@@ -13486,6 +13486,12 @@
   {
    "name": "syou1024.1025",
    "username": "syou1024.1025",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Hugo.costa",
+   "username": "13h._.c",
    "position": "",
    "role": ""
   }
