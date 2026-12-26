@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2764,
+ "members": 2767,
  "players": [
   {
    "name": "管理人",
@@ -13396,6 +13396,12 @@
   {
    "name": "coco",
    "username": "0624coco39",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "nkenbou109",
+   "username": "nkenbou109",
    "position": "",
    "role": ""
   }
