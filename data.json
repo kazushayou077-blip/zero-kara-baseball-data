@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2746,
+ "members": 2750,
  "players": [
   {
    "name": "管理人",
@@ -13330,6 +13330,12 @@
   {
    "name": "ゆーた",
    "username": "yu_ta1017",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "りゆん",
+   "username": "rynkawamura",
    "position": "",
    "role": ""
   }
