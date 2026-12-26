@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2787,
+ "members": 2788,
  "players": [
   {
    "name": "管理人",
@@ -13558,6 +13558,12 @@
   {
    "name": "こたろー",
    "username": "kota_114114",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "こうたろう",
+   "username": "kotaro89.209",
    "position": "",
    "role": ""
   }
