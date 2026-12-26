@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2700,
+ "members": 2705,
  "players": [
   {
    "name": "管理人",
@@ -13186,6 +13186,18 @@
   {
    "name": "yu1213_ma__",
    "username": "yu1213_ma__",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "issui",
+   "username": "issui_buta",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yuto_oneda",
+   "username": "oneda.yuto.477415",
    "position": "",
    "role": ""
   }
