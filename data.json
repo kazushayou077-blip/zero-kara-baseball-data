@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2802,
+ "members": 2804,
  "players": [
   {
    "name": "管理人",
@@ -13642,6 +13642,12 @@
   {
    "name": "yutoyqk4",
    "username": "yutoyqk4",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Haruka Teramoto",
+   "username": "haru_5113",
    "position": "",
    "role": ""
   }
