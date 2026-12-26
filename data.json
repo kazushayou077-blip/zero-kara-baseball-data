@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2735,
+ "members": 2736,
  "players": [
   {
    "name": "管理人",
@@ -13294,6 +13294,12 @@
   {
    "name": "けんと⚾",
    "username": "kennto_dayo",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "山田昊輝",
+   "username": "kouki.y777",
    "position": "",
    "role": ""
   }
