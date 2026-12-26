@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2783,
+ "members": 2785,
  "players": [
   {
    "name": "管理人",
@@ -13522,6 +13522,12 @@
   {
    "name": "y3_5.sei",
    "username": "y3_5.sei",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "しんた",
+   "username": "shin.ta0508",
    "position": "",
    "role": ""
   }
