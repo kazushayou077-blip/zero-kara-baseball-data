@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2752,
+ "members": 2756,
  "players": [
   {
    "name": "管理人",
@@ -13355,6 +13355,18 @@
    "name": "tabata.kazuya",
    "username": "tabata.kazuya",
    "position": "キャッチャー",
+   "role": ""
+  },
+  {
+   "name": "hinata19707",
+   "username": "hinata19707",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "KSK",
+   "username": "ryo_kou.0_",
+   "position": "",
    "role": ""
   }
  ],
