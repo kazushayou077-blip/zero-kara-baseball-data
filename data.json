@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2713,
+ "members": 2715,
  "players": [
   {
    "name": "管理人",
@@ -13240,6 +13240,12 @@
   {
    "name": "じょう",
    "username": "xiayezhangyilang3",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "みずと",
+   "username": "misudomizuto",
    "position": "",
    "role": ""
   }
