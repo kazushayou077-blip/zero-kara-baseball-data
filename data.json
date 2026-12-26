@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2768,
+ "members": 2770,
  "players": [
   {
    "name": "管理人",
@@ -13408,6 +13408,18 @@
   {
    "name": "Alex",
    "username": "alex_asato",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "しゅんた",
+   "username": "_sh8nn1.4",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "eitaaa0206",
+   "username": "eitaaa0206",
    "position": "",
    "role": ""
   }
