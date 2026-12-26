@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2750,
+ "members": 2752,
  "players": [
   {
    "name": "管理人",
@@ -13336,6 +13336,18 @@
   {
    "name": "りゆん",
    "username": "rynkawamura",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ヒルタ",
+   "username": "k.hiruta_818",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "mi.na.to.725",
+   "username": "mi.na.to.725",
    "position": "",
    "role": ""
   }
