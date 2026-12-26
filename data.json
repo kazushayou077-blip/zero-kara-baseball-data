@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2678,
+ "members": 2683,
  "players": [
   {
    "name": "管理人",
@@ -13114,6 +13114,24 @@
   {
    "name": "my.toa_0918",
    "username": "my.toa_0918",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "希一郎",
+   "username": "kiichiro7.21",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "白幡真秀",
+   "username": "shirahata522",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "羽生 月聖",
+   "username": "u6iny_h",
    "position": "",
    "role": ""
   }
