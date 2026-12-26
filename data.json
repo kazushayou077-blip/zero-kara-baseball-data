@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2785,
+ "members": 2787,
  "players": [
   {
    "name": "管理人",
@@ -13529,6 +13529,18 @@
    "name": "しんた",
    "username": "shin.ta0508",
    "position": "",
+   "role": ""
+  },
+  {
+   "name": "kaeee_de0",
+   "username": "kaeee_de0",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "shun_running1",
+   "username": "shun_running1",
+   "position": "ピッチャー",
    "role": ""
   }
  ],
