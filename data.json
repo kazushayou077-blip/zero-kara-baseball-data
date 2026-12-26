@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2763,
+ "members": 2764,
  "players": [
   {
    "name": "管理人",
@@ -13390,6 +13390,12 @@
   {
    "name": "syun",
    "username": "syun04220",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "coco",
+   "username": "0624coco39",
    "position": "",
    "role": ""
   }
