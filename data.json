@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2840,
+ "members": 2842,
  "players": [
   {
    "name": "管理人",
@@ -13816,6 +13816,12 @@
   {
    "name": "山本悠斗",
    "username": "yuto_y130625",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "関兜希",
+   "username": "sekijaga",
    "position": "",
    "role": ""
   }
