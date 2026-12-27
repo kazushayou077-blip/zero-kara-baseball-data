@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2812,
+ "members": 2816,
  "players": [
   {
    "name": "管理人",
@@ -13696,6 +13696,30 @@
   {
    "name": "t_ryogram",
    "username": "t_ryogram",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "keigo20555",
+   "username": "keigo20555",
+   "position": "中継ぎ",
+   "role": ""
+  },
+  {
+   "name": "kuga.0824",
+   "username": "kuga.0824",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "たこりく",
+   "username": "takoyakiriku.0205",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "toma.06141226",
+   "username": "toma.06141226",
    "position": "",
    "role": ""
   }
