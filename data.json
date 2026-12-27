@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2808,
+ "members": 2810,
  "players": [
   {
    "name": "管理人",
@@ -13672,6 +13672,12 @@
   {
    "name": "shun_ta36",
    "username": "shun_ta36",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "mina624535",
+   "username": "mina624535",
    "position": "",
    "role": ""
   }
