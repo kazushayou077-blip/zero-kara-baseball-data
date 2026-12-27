@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2846,
+ "members": 2845,
  "players": [
   {
    "name": "管理人",
@@ -13840,6 +13840,12 @@
   {
    "name": "noamaru_ringo",
    "username": "noamaru_ringo",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "taishi4127",
+   "username": "taishi4127",
    "position": "",
    "role": ""
   }
