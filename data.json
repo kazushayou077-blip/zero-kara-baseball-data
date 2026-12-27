@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2875,
+ "members": 2877,
  "players": [
   {
    "name": "管理人",
@@ -13990,6 +13990,24 @@
   {
    "name": "湊司",
    "username": "soushi.20",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "徠夢",
+   "username": "87.raimu",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "近藤敬葵",
+   "username": "takaki.tf",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "to.4an",
+   "username": "to.4an",
    "position": "",
    "role": ""
   }
