@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2857,
+ "members": 2858,
  "players": [
   {
    "name": "管理人",
@@ -13913,6 +13913,12 @@
    "name": "毘沙門天",
    "username": "ryuya.231231",
    "position": "",
+   "role": ""
+  },
+  {
+   "name": "谷口泰志",
+   "username": "taishi201319",
+   "position": "キャッチャー",
    "role": ""
   }
  ],
