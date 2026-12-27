@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2879,
+ "members": 2880,
  "players": [
   {
    "name": "管理人",
@@ -14075,6 +14075,12 @@
    "name": "shi_50_",
    "username": "shi_50_",
    "position": "ライト",
+   "role": ""
+  },
+  {
+   "name": "柏田柊馬",
+   "username": "kasi_shu_1210_0629",
+   "position": "",
    "role": ""
   }
  ],
