@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2852,
+ "members": 2854,
  "players": [
   {
    "name": "管理人",
@@ -13882,6 +13882,12 @@
   {
    "name": "海斗",
    "username": "sugihara1218",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "haru.4823",
+   "username": "haru.4823",
    "position": "",
    "role": ""
   }
