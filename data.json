@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2879,
+ "members": 2882,
  "players": [
   {
    "name": "管理人",
@@ -14008,6 +14008,12 @@
   {
    "name": "to.4an",
    "username": "to.4an",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "（株）ハセ川",
+   "username": "kabu_hasegawa",
    "position": "",
    "role": ""
   }
