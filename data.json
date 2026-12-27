@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2842,
+ "members": 2844,
  "players": [
   {
    "name": "管理人",
@@ -13822,6 +13822,18 @@
   {
    "name": "関兜希",
    "username": "sekijaga",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "kira 　12",
+   "username": "kira.50212",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "rikkikunn",
+   "username": "rikkikunn",
    "position": "",
    "role": ""
   }
