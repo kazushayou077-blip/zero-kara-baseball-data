@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2849,
+ "members": 2850,
  "players": [
   {
    "name": "管理人",
@@ -13870,6 +13870,12 @@
   {
    "name": "kou0430kou",
    "username": "kou0430kou",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Hotaru",
+   "username": "korotailang6",
    "position": "",
    "role": ""
   }
