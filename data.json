@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2821,
+ "members": 2822,
  "players": [
   {
    "name": "管理人",
@@ -13756,6 +13756,12 @@
   {
    "name": "yuuto85994",
    "username": "yuuto85994",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Nobunari",
+   "username": "bobiorogon30",
    "position": "",
    "role": ""
   }
