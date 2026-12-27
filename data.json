@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2885,
+ "members": 2879,
  "players": [
   {
    "name": "管理人",
@@ -14063,6 +14063,18 @@
    "name": "煌平",
    "username": "kohei06242012",
    "position": "",
+   "role": ""
+  },
+  {
+   "name": "ouka.4030",
+   "username": "ouka.4030",
+   "position": "ショート",
+   "role": ""
+  },
+  {
+   "name": "shi_50_",
+   "username": "shi_50_",
+   "position": "ライト",
    "role": ""
   }
  ],
