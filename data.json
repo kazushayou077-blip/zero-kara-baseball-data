@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2811,
+ "members": 2812,
  "players": [
   {
    "name": "管理人",
@@ -13690,6 +13690,12 @@
   {
    "name": "そーあ",
    "username": "soua0912",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "t_ryogram",
+   "username": "t_ryogram",
    "position": "",
    "role": ""
   }
