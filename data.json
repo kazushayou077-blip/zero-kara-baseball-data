@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2844,
+ "members": 2846,
  "players": [
   {
    "name": "管理人",
@@ -13834,6 +13834,12 @@
   {
    "name": "rikkikunn",
    "username": "rikkikunn",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "noamaru_ringo",
+   "username": "noamaru_ringo",
    "position": "",
    "role": ""
   }
