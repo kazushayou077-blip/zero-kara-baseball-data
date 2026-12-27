@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2860,
+ "members": 2862,
  "players": [
   {
    "name": "管理人",
@@ -13919,6 +13919,18 @@
    "name": "谷口泰志",
    "username": "taishi201319",
    "position": "キャッチャー",
+   "role": ""
+  },
+  {
+   "name": "なっつ｜4児ママの業スー生活",
+   "username": "nattsu_ikuji",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ヘムヘム",
+   "username": "sakuramoti2003",
+   "position": "",
    "role": ""
   }
  ],
