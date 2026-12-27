@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2862,
+ "members": 2863,
  "players": [
   {
    "name": "管理人",
@@ -13930,6 +13930,24 @@
   {
    "name": "ヘムヘム",
    "username": "sakuramoti2003",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "20_kk_46_04",
+   "username": "20_kk_46_04",
+   "position": "センター",
+   "role": ""
+  },
+  {
+   "name": "kouta4.23",
+   "username": "kouta4.23",
+   "position": "ライト",
+   "role": ""
+  },
+  {
+   "name": "Sh0t99",
+   "username": "sh0t997",
    "position": "",
    "role": ""
   }
