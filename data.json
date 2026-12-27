@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2884,
+ "members": 2885,
  "players": [
   {
    "name": "管理人",
@@ -14056,6 +14056,12 @@
   {
    "name": "岡田晃志",
    "username": "huangzhigangtian",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "煌平",
+   "username": "kohei06242012",
    "position": "",
    "role": ""
   }
