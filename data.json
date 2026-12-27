@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2857,
+ "members": 2858,
  "players": [
   {
    "name": "管理人",
@@ -13900,6 +13900,12 @@
   {
    "name": "しょま",
    "username": "sh.oma7777777558855",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "_ti3ga",
+   "username": "_ti3ga",
    "position": "",
    "role": ""
   }
