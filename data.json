@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2953,
+ "members": 2954,
  "players": [
   {
    "name": "管理人",
@@ -14434,6 +14434,12 @@
   {
    "name": "たくと",
    "username": "takuto8491",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "_21.悠太",
+   "username": "k.yta21",
    "position": "",
    "role": ""
   }
