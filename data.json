@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2951,
+ "members": 2952,
  "players": [
   {
    "name": "管理人",
@@ -14344,6 +14344,12 @@
   {
    "name": "隆斗",
    "username": "ryuto_6410",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "タカハシユウヤ",
+   "username": "yuchanyao_",
    "position": "",
    "role": ""
   }
