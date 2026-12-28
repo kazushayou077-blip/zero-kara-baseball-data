@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2899,
+ "members": 2902,
  "players": [
   {
    "name": "管理人",
@@ -14153,6 +14153,18 @@
    "name": "sho_ta0304",
    "username": "sho_ta0304",
    "position": "ピッチャー",
+   "role": ""
+  },
+  {
+   "name": "涼晴",
+   "username": "ryo_ogu74",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yukikazu0",
+   "username": "yukikazu0",
+   "position": "",
    "role": ""
   }
  ],
