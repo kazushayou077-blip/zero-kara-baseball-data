@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2948,
+ "members": 2950,
  "players": [
   {
    "name": "管理人",
@@ -14332,6 +14332,12 @@
   {
    "name": "こと",
    "username": "koto67____yakyudaisuki8",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "LADECKER",
+   "username": "musedevladecker",
    "position": "",
    "role": ""
   }
