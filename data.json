@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2946,
+ "members": 2948,
  "players": [
   {
    "name": "管理人",
@@ -14320,6 +14320,12 @@
   {
    "name": "池勝謙悟",
    "username": "kennn316",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "あたか",
+   "username": "3yana_x",
    "position": "",
    "role": ""
   }
