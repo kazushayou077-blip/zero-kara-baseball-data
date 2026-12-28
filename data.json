@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2949,
+ "members": 2950,
  "players": [
   {
    "name": "管理人",
@@ -14410,6 +14410,12 @@
   {
    "name": "代走要員",
    "username": "daizou99",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "匠摩",
+   "username": "itoshoma2539",
    "position": "",
    "role": ""
   }
