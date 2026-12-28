@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2930,
+ "members": 2932,
  "players": [
   {
    "name": "管理人",
@@ -14260,6 +14260,12 @@
   {
    "name": "大樹",
    "username": "mr_dai112334",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Ren",
+   "username": "reen01213",
    "position": "",
    "role": ""
   }
