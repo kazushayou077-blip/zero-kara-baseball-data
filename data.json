@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2902,
+ "members": 2904,
  "players": [
   {
    "name": "管理人",
@@ -14164,6 +14164,12 @@
   {
    "name": "yukikazu0",
    "username": "yukikazu0",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "吉村大翔",
+   "username": "h.y_o26s17",
    "position": "",
    "role": ""
   }
