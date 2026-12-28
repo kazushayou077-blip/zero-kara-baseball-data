@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2926,
+ "members": 2927,
  "players": [
   {
    "name": "管理人",
@@ -14248,6 +14248,12 @@
   {
    "name": "h_yuuu21",
    "username": "h_yuuu21",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "kodai1205",
+   "username": "kodai12051",
    "position": "",
    "role": ""
   }
