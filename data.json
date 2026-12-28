@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2905,
+ "members": 2907,
  "players": [
   {
    "name": "管理人",
@@ -14170,6 +14170,12 @@
   {
    "name": "吉村大翔",
    "username": "h.y_o26s17",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "3710",
+   "username": "n.mina_to",
    "position": "",
    "role": ""
   }
