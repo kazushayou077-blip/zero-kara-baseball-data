@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2921,
+ "members": 2922,
  "players": [
   {
    "name": "管理人",
@@ -14230,6 +14230,12 @@
   {
    "name": "yuto.49865897",
    "username": "yuto.49865897",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yusei._.1009",
+   "username": "yusei._.1009",
    "position": "",
    "role": ""
   }
