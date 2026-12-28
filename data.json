@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2950,
+ "members": 2951,
  "players": [
   {
    "name": "管理人",
@@ -14416,6 +14416,12 @@
   {
    "name": "匠摩",
    "username": "itoshoma2539",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ntk.28rf",
+   "username": "ntk.28rf",
    "position": "",
    "role": ""
   }
