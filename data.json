@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2954,
+ "members": 2955,
  "players": [
   {
    "name": "管理人",
@@ -14440,6 +14440,12 @@
   {
    "name": "_21.悠太",
    "username": "k.yta21",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "arata94719",
+   "username": "arata94719",
    "position": "",
    "role": ""
   }
