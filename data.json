@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2927,
+ "members": 2931,
  "players": [
   {
    "name": "管理人",
@@ -14254,6 +14254,12 @@
   {
    "name": "kodai1205",
    "username": "kodai12051",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "大樹",
+   "username": "mr_dai112334",
    "position": "",
    "role": ""
   }
