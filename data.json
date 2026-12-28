@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2948,
+ "members": 2949,
  "players": [
   {
    "name": "管理人",
@@ -14404,6 +14404,12 @@
   {
    "name": "ゆうあ",
    "username": "yuua._.317",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "代走要員",
+   "username": "daizou99",
    "position": "",
    "role": ""
   }
