@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2967,
+ "members": 2969,
  "players": [
   {
    "name": "管理人",
@@ -14500,6 +14500,12 @@
   {
    "name": "Nico Morris | モリス ニコス",
    "username": "nicomorris.baseball",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "so_rna522",
+   "username": "so_rna522",
    "position": "",
    "role": ""
   }
