@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2955,
+ "members": 2959,
  "players": [
   {
    "name": "管理人",
@@ -14452,6 +14452,12 @@
   {
    "name": "手塚成斗",
    "username": "nrt_qb9",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "司馬陽斗",
+   "username": "5.haruto.01",
    "position": "",
    "role": ""
   }
