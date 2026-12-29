@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2960,
+ "members": 2963,
  "players": [
   {
    "name": "管理人",
@@ -14464,6 +14464,12 @@
   {
    "name": "ko_.k_111",
    "username": "ko_.k_111",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "chiyo_ssk",
+   "username": "chiyo_ssk",
    "position": "",
    "role": ""
   }
