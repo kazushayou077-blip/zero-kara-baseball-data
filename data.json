@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2977,
+ "members": 2978,
  "players": [
   {
    "name": "管理人",
@@ -14548,6 +14548,12 @@
   {
    "name": "昇太",
    "username": "shota_163",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "muratanugo",
+   "username": "muratanugo",
    "position": "",
    "role": ""
   }
