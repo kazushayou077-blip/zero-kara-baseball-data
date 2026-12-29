@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2977,
+ "members": 2978,
  "players": [
   {
    "name": "管理人",
@@ -14596,6 +14596,12 @@
   {
    "name": "ayu.mu1211",
    "username": "ayu.mu1211",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "shun0830.14",
+   "username": "shun0830.14",
    "position": "",
    "role": ""
   }
