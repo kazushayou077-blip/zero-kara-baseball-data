@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2970,
+ "members": 2971,
  "players": [
   {
    "name": "管理人",
@@ -14530,6 +14530,12 @@
   {
    "name": "akito_7",
    "username": "akito_toki_wa79",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ritsu",
+   "username": "rit_su26",
    "position": "",
    "role": ""
   }
