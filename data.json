@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2965,
+ "members": 2967,
  "players": [
   {
    "name": "管理人",
@@ -14482,6 +14482,18 @@
   {
    "name": "Rinato",
    "username": "rinato59",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ayumu",
+   "username": "ayu107003",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "MYわーるど",
+   "username": "m._ma_nato",
    "position": "",
    "role": ""
   }
