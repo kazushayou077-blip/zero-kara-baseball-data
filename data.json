@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2972,
+ "members": 2974,
  "players": [
   {
    "name": "管理人",
@@ -14536,6 +14536,12 @@
   {
    "name": "ritsu",
    "username": "rit_su26",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "キャッチャーミット",
+   "username": "kawatasouma9",
    "position": "",
    "role": ""
   }
