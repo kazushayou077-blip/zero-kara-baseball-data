@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2974,
+ "members": 2976,
  "players": [
   {
    "name": "管理人",
@@ -14542,6 +14542,12 @@
   {
    "name": "キャッチャーミット",
    "username": "kawatasouma9",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "昇太",
+   "username": "shota_163",
    "position": "",
    "role": ""
   }
