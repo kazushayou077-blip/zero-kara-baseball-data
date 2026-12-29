@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2966,
+ "members": 2967,
  "players": [
   {
    "name": "管理人",
@@ -14494,6 +14494,12 @@
   {
    "name": "MYわーるど",
    "username": "m._ma_nato",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Nico Morris | モリス ニコス",
+   "username": "nicomorris.baseball",
    "position": "",
    "role": ""
   }
