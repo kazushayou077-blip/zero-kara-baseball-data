@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2980,
+ "members": 2981,
  "players": [
   {
    "name": "管理人",
@@ -14614,6 +14614,12 @@
   {
    "name": "西颯",
    "username": "xisa9749",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Ichik@",
+   "username": "ichika78679",
    "position": "",
    "role": ""
   }
