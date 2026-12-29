@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2968,
+ "members": 2970,
  "players": [
   {
    "name": "管理人",
@@ -14524,6 +14524,12 @@
   {
    "name": "usiequalover000",
    "username": "usiequalover000",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "akito_7",
+   "username": "akito_toki_wa79",
    "position": "",
    "role": ""
   }
