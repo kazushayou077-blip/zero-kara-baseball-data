@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2959,
+ "members": 2960,
  "players": [
   {
    "name": "管理人",
@@ -14458,6 +14458,12 @@
   {
    "name": "司馬陽斗",
    "username": "5.haruto.01",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ko_.k_111",
+   "username": "ko_.k_111",
    "position": "",
    "role": ""
   }
