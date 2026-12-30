@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2985,
+ "members": 2986,
  "players": [
   {
    "name": "管理人",
@@ -14644,6 +14644,12 @@
   {
    "name": "小林ーーーーーー！！！！",
    "username": "jq50370",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "toki_2575",
+   "username": "toki_2575",
    "position": "",
    "role": ""
   }
