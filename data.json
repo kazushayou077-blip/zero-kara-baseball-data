@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2986,
+ "members": 2988,
  "players": [
   {
    "name": "管理人",
@@ -14698,6 +14698,12 @@
   {
    "name": "seen",
    "username": "seen9340",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "山田 翔",
+   "username": "kakeru89340",
    "position": "",
    "role": ""
   }
