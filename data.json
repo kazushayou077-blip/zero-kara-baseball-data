@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2986,
+ "members": 2985,
  "players": [
   {
    "name": "管理人",
@@ -14650,6 +14650,12 @@
   {
    "name": "toki_2575",
    "username": "toki_2575",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ousuke_3412",
+   "username": "ousuke_3412",
    "position": "",
    "role": ""
   }
