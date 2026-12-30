@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2983,
+ "members": 2984,
  "players": [
   {
    "name": "管理人",
@@ -14632,6 +14632,12 @@
   {
    "name": "s.ruiku",
    "username": "s.ruiku",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "翔斗",
+   "username": "syoto.918",
    "position": "",
    "role": ""
   }
