@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2984,
+ "members": 2985,
  "players": [
   {
    "name": "管理人",
@@ -14734,6 +14734,12 @@
   {
    "name": "怜旺",
    "username": "re_xo.516",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "rikiki.310",
+   "username": "rikiki.310",
    "position": "",
    "role": ""
   }
