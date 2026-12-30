@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2985,
+ "members": 2986,
  "players": [
   {
    "name": "管理人",
@@ -14656,6 +14656,12 @@
   {
    "name": "ousuke_3412",
    "username": "ousuke_3412",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "hinata-o",
+   "username": "hinatabocco.d.o.b",
    "position": "",
    "role": ""
   }
