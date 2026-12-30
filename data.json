@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2984,
+ "members": 2986,
  "players": [
   {
    "name": "管理人",
@@ -14692,6 +14692,12 @@
   {
    "name": "ひろ",
    "username": "look_up_the_sun",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "seen",
+   "username": "seen9340",
    "position": "",
    "role": ""
   }
