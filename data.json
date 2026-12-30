@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2982,
+ "members": 2983,
  "players": [
   {
    "name": "管理人",
@@ -14626,6 +14626,12 @@
   {
    "name": "森川大輝",
    "username": "dinosaur2525",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "s.ruiku",
+   "username": "s.ruiku",
    "position": "",
    "role": ""
   }
