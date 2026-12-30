@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2988,
+ "members": 2985,
  "players": [
   {
    "name": "管理人",
@@ -14722,6 +14722,12 @@
   {
    "name": "裕介",
    "username": "yusuk927e",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "HIKO-hiko",
+   "username": "sad.aaki",
    "position": "",
    "role": ""
   }
