@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2986,
+ "members": 2987,
  "players": [
   {
    "name": "管理人",
@@ -14662,6 +14662,12 @@
   {
    "name": "hinata-o",
    "username": "hinatabocco.d.o.b",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "toshi9dj",
+   "username": "toshi9dj",
    "position": "",
    "role": ""
   }
