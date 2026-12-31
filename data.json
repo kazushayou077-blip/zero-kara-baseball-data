@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3003,
+ "members": 3004,
  "players": [
   {
    "name": "管理人",
@@ -14878,6 +14878,12 @@
   {
    "name": "玲央",
    "username": "potetohed0101",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "keito_59",
+   "username": "keito_59",
    "position": "",
    "role": ""
   }
