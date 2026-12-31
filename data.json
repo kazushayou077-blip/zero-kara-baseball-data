@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2989,
+ "members": 2990,
  "players": [
   {
    "name": "管理人",
@@ -14806,6 +14806,12 @@
   {
    "name": "結威",
    "username": "yui_0831giants",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "奏音",
+   "username": "simba6185115",
    "position": "",
    "role": ""
   }
