@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3002,
+ "members": 3003,
  "players": [
   {
    "name": "管理人",
@@ -14866,6 +14866,18 @@
   {
    "name": "飛龍",
    "username": "qsox6m._",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "じゅん",
+   "username": "jun503954",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "玲央",
+   "username": "potetohed0101",
    "position": "",
    "role": ""
   }
