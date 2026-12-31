@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2990,
+ "members": 2991,
  "players": [
   {
    "name": "管理人",
@@ -14812,6 +14812,12 @@
   {
    "name": "奏音",
    "username": "simba6185115",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "寺田琥徹",
+   "username": "t_89k414",
    "position": "",
    "role": ""
   }
