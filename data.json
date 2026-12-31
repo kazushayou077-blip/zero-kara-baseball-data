@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2983,
+ "members": 2984,
  "players": [
   {
    "name": "管理人",
@@ -14746,6 +14746,12 @@
   {
    "name": "結城　楓",
    "username": "kaede_121003",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "shin do u",
+   "username": "orehazuiqiang",
    "position": "",
    "role": ""
   }
