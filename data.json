@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3006,
+ "members": 3007,
  "players": [
   {
    "name": "管理人",
@@ -14890,6 +14890,12 @@
   {
    "name": "あれん",
    "username": "gonzaresaren",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "shuno",
+   "username": "shuno.8",
    "position": "",
    "role": ""
   }
