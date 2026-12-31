@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3004,
+ "members": 3005,
  "players": [
   {
    "name": "管理人",
@@ -14884,6 +14884,12 @@
   {
    "name": "keito_59",
    "username": "keito_59",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "あれん",
+   "username": "gonzaresaren",
    "position": "",
    "role": ""
   }
