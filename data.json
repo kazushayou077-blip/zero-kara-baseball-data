@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2985,
+ "members": 2986,
  "players": [
   {
    "name": "管理人",
@@ -14770,6 +14770,18 @@
   {
    "name": "𝐮𝐦𝐢",
    "username": "ushi_umi28",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "成川太陽",
+   "username": "chengchuantaiyang",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yamato_232026",
+   "username": "yamato_232026",
    "position": "",
    "role": ""
   }
