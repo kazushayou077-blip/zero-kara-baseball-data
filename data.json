@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2991,
+ "members": 2992,
  "players": [
   {
    "name": "管理人",
@@ -14818,6 +14818,12 @@
   {
    "name": "寺田琥徹",
    "username": "t_89k414",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "daiki0402dk",
+   "username": "daiki0402dk",
    "position": "",
    "role": ""
   }
