@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2997,
+ "members": 3000,
  "players": [
   {
    "name": "管理人",
@@ -14848,6 +14848,18 @@
   {
    "name": "アパスカパス2",
    "username": "hendiamahsua",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "アイドル研究所",
+   "username": "aidorukenkyuuzyoseen2026",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ゴッホ",
+   "username": "gohho531",
    "position": "",
    "role": ""
   }
