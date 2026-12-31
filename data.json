@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2984,
+ "members": 2985,
  "players": [
   {
    "name": "管理人",
@@ -14764,6 +14764,12 @@
   {
    "name": "🎌荒　井　俊　春/Arai Toshiharu 🇯🇵×🇵🇭×🇪🇸×⚾️",
    "username": "haru._base",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "𝐮𝐦𝐢",
+   "username": "ushi_umi28",
    "position": "",
    "role": ""
   }
