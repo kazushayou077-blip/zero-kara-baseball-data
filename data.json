@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2994,
+ "members": 2995,
  "players": [
   {
    "name": "管理人",
@@ -14830,6 +14830,12 @@
   {
    "name": "竹林隼士",
    "username": "ha.yato8393",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "荒木颯",
+   "username": "sahuangmu",
    "position": "",
    "role": ""
   }
