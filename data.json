@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2995,
+ "members": 2996,
  "players": [
   {
    "name": "管理人",
@@ -14836,6 +14836,12 @@
   {
    "name": "荒木颯",
    "username": "sahuangmu",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ta.1026518",
+   "username": "ta.1026518",
    "position": "",
    "role": ""
   }
