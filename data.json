@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 2986,
+ "members": 2987,
  "players": [
   {
    "name": "管理人",
@@ -14794,6 +14794,12 @@
   {
    "name": "hinat.36",
    "username": "hinat.36",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ゆーせい",
+   "username": "yusei2632",
    "position": "",
    "role": ""
   }
