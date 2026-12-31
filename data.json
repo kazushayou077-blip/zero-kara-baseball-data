@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3000,
+ "members": 3002,
  "players": [
   {
    "name": "管理人",
@@ -14860,6 +14860,12 @@
   {
    "name": "ゴッホ",
    "username": "gohho531",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "飛龍",
+   "username": "qsox6m._",
    "position": "",
    "role": ""
   }
