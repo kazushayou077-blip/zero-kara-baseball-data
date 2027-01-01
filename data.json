@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3006,
+ "members": 3007,
  "players": [
   {
    "name": "管理人",
@@ -14902,6 +14902,12 @@
   {
    "name": "koki_3260",
    "username": "koki_3260",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "うえはら ひろむ",
+   "username": "h__uhrm0921",
    "position": "",
    "role": ""
   }
