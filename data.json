@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3022,
+ "members": 3023,
  "players": [
   {
    "name": "管理人",
@@ -14956,6 +14956,12 @@
   {
    "name": "2kawata  kakeru3",
    "username": "kakeru.11.23",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "kisaragigawa",
+   "username": "kisaragigawa",
    "position": "",
    "role": ""
   }
