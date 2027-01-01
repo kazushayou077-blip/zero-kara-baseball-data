@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3024,
+ "members": 3019,
  "players": [
   {
    "name": "管理人",
@@ -14962,6 +14962,12 @@
   {
    "name": "kisaragigawa",
    "username": "kisaragigawa",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "keigo5925",
+   "username": "keigo5925",
    "position": "",
    "role": ""
   }
