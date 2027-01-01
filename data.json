@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3013,
+ "members": 3015,
  "players": [
   {
    "name": "管理人",
@@ -14920,6 +14920,12 @@
   {
    "name": "こうのすけ",
    "username": "kounosuke890",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "sa.toshi2270",
+   "username": "sa.toshi2270",
    "position": "",
    "role": ""
   }
