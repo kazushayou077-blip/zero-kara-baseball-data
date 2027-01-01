@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3018,
+ "members": 3019,
  "players": [
   {
    "name": "管理人",
@@ -14938,6 +14938,12 @@
   {
    "name": "佐藤アサヒ（10）",
    "username": "atag5600",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "清野智輝(Space of Pumpkin)",
+   "username": "tomokey_duffy",
    "position": "",
    "role": ""
   }
