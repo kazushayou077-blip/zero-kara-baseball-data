@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3019,
+ "members": 3020,
  "players": [
   {
    "name": "管理人",
@@ -14944,6 +14944,12 @@
   {
    "name": "清野智輝(Space of Pumpkin)",
    "username": "tomokey_duffy",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ゆーと",
+   "username": "satoyu.0115",
    "position": "",
    "role": ""
   }
