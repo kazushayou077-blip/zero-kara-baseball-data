@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3005,
+ "members": 3006,
  "players": [
   {
    "name": "管理人",
@@ -14896,6 +14896,12 @@
   {
    "name": "shuno",
    "username": "shuno.8",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "koki_3260",
+   "username": "koki_3260",
    "position": "",
    "role": ""
   }
