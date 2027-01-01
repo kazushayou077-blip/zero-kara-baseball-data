@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3015,
+ "members": 3016,
  "players": [
   {
    "name": "管理人",
@@ -14926,6 +14926,12 @@
   {
    "name": "sa.toshi2270",
    "username": "sa.toshi2270",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Ao",
+   "username": "aotoo23665",
    "position": "",
    "role": ""
   }
