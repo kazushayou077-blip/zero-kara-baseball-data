@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3019,
+ "members": 3020,
  "players": [
   {
    "name": "管理人",
@@ -15004,6 +15004,12 @@
   {
    "name": "おうこちゃんよー",
    "username": "oma012135",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "Tsha-Kana2814",
+   "username": "tshakana2814",
    "position": "",
    "role": ""
   }
