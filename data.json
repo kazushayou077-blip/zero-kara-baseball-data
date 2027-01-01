@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3020,
+ "members": 3021,
  "players": [
   {
    "name": "管理人",
@@ -14950,6 +14950,12 @@
   {
    "name": "ゆーと",
    "username": "satoyu.0115",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "2kawata  kakeru3",
+   "username": "kakeru.11.23",
    "position": "",
    "role": ""
   }
