@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3019,
+ "members": 3020,
  "players": [
   {
    "name": "管理人",
@@ -14998,6 +14998,12 @@
   {
    "name": "上原侑記",
    "username": "yuki4777",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "おうこちゃんよー",
+   "username": "oma012135",
    "position": "",
    "role": ""
   }
