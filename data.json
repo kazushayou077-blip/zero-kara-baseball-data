@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3018,
+ "members": 3019,
  "players": [
   {
    "name": "管理人",
@@ -14992,6 +14992,12 @@
   {
    "name": "髙橋寛平",
    "username": "gaoqiaokuanping",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "上原侑記",
+   "username": "yuki4777",
    "position": "",
    "role": ""
   }
