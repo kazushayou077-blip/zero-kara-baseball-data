@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3013,
+ "members": 3014,
  "players": [
   {
    "name": "管理人",
@@ -14914,6 +14914,12 @@
   {
    "name": "松田清想",
    "username": "matuda.5.shion0718",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "こうのすけ",
+   "username": "kounosuke890",
    "position": "",
    "role": ""
   }
