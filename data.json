@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3042,
+ "members": 3043,
  "players": [
   {
    "name": "管理人",
@@ -15112,6 +15112,12 @@
   {
    "name": "kanta46137",
    "username": "kanta46137",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ひいろ",
+   "username": "hiir01213",
    "position": "",
    "role": ""
   }
