@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3032,
+ "members": 3033,
  "players": [
   {
    "name": "管理人",
@@ -15064,6 +15064,12 @@
   {
    "name": "勝山榮人",
    "username": "eito9.3",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "hiroto_09240",
+   "username": "hiroto_09240",
    "position": "",
    "role": ""
   }
