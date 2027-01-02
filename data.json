@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3055,
+ "members": 3057,
  "players": [
   {
    "name": "管理人",
@@ -15154,6 +15154,12 @@
   {
    "name": "ひびき",
    "username": "hwhsjjse",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "吉岡晟汰",
+   "username": "_____seita77",
    "position": "",
    "role": ""
   }
