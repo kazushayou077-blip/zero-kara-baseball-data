@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3058,
+ "members": 3060,
  "players": [
   {
    "name": "管理人",
@@ -15161,6 +15161,18 @@
    "name": "吉岡晟汰",
    "username": "_____seita77",
    "position": "",
+   "role": ""
+  },
+  {
+   "name": "凌登",
+   "username": "9rr.ooy",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "るしん",
+   "username": "rushin_115",
+   "position": "ピッチャー",
    "role": ""
   }
  ],
