@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3035,
+ "members": 3037,
  "players": [
   {
    "name": "管理人",
@@ -15088,6 +15088,12 @@
   {
    "name": "🌺Nagito🌺",
    "username": "nagito3520",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "とものり",
+   "username": "tomonori5109",
    "position": "",
    "role": ""
   }
