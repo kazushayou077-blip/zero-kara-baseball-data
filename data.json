@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3067,
+ "members": 3068,
  "players": [
   {
    "name": "管理人",
@@ -15220,6 +15220,12 @@
   {
    "name": "2525hakuri_san",
    "username": "2525hakuri_san",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "麦茶まほろ",
+   "username": "mahoro0714",
    "position": "",
    "role": ""
   }
