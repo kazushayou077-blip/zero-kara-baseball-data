@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3048,
+ "members": 3049,
  "players": [
   {
    "name": "管理人",
@@ -15130,6 +15130,12 @@
   {
    "name": "純平",
    "username": "jun.pei.587",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "yu_uki80_80",
+   "username": "yu_uki80_80",
    "position": "",
    "role": ""
   }
