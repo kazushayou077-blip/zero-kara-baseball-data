@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3045,
+ "members": 3047,
  "players": [
   {
    "name": "管理人",
@@ -15118,6 +15118,12 @@
   {
    "name": "ひいろ",
    "username": "hiir01213",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "トラップ大好き少年(*^ω^*)",
+   "username": "hana_thann",
    "position": "",
    "role": ""
   }
