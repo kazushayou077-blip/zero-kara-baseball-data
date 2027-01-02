@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3038,
+ "members": 3039,
  "players": [
   {
    "name": "管理人",
@@ -15100,6 +15100,12 @@
   {
    "name": "だいすけ",
    "username": "yamauchi25",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "たけや",
+   "username": "takey_a15",
    "position": "",
    "role": ""
   }
