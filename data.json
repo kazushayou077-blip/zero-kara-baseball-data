@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3060,
+ "members": 3061,
  "players": [
   {
    "name": "管理人",
@@ -15173,6 +15173,18 @@
    "name": "るしん",
    "username": "rushin_115",
    "position": "ピッチャー",
+   "role": ""
+  },
+  {
+   "name": "aoao_721",
+   "username": "aoao_721",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "riiikt__1106",
+   "username": "riiikt__1106",
+   "position": "",
    "role": ""
   }
  ],
