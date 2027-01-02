@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3064,
+ "members": 3065,
  "players": [
   {
    "name": "管理人",
@@ -15208,6 +15208,12 @@
   {
    "name": "じゅきや",
    "username": "juki_23ya",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "星絢斗",
+   "username": "ayato_.h",
    "position": "",
    "role": ""
   }
