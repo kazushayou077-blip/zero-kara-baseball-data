@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3021,
+ "members": 3023,
  "players": [
   {
    "name": "管理人",
@@ -15022,6 +15022,12 @@
   {
    "name": "Akito",
    "username": "aki55001127",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "てぃ。",
+   "username": "taii082726",
    "position": "",
    "role": ""
   }
