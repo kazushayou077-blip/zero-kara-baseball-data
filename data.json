@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3039,
+ "members": 3041,
  "players": [
   {
    "name": "管理人",
@@ -15106,6 +15106,12 @@
   {
    "name": "たけや",
    "username": "takey_a15",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "kanta46137",
+   "username": "kanta46137",
    "position": "",
    "role": ""
   }
