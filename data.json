@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3047,
+ "members": 3048,
  "players": [
   {
    "name": "管理人",
@@ -15124,6 +15124,12 @@
   {
    "name": "トラップ大好き少年(*^ω^*)",
    "username": "hana_thann",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "純平",
+   "username": "jun.pei.587",
    "position": "",
    "role": ""
   }
