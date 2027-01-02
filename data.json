@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3064,
+ "members": 3067,
  "players": [
   {
    "name": "管理人",
@@ -15214,6 +15214,12 @@
   {
    "name": "星絢斗",
    "username": "ayato_.h",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "2525hakuri_san",
+   "username": "2525hakuri_san",
    "position": "",
    "role": ""
   }
