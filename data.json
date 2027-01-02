@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3037,
+ "members": 3038,
  "players": [
   {
    "name": "管理人",
@@ -15094,6 +15094,12 @@
   {
    "name": "とものり",
    "username": "tomonori5109",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "だいすけ",
+   "username": "yamauchi25",
    "position": "",
    "role": ""
   }
