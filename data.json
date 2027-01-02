@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3053,
+ "members": 3054,
  "players": [
   {
    "name": "管理人",
@@ -15148,6 +15148,12 @@
   {
    "name": "sr__leon1201",
    "username": "sr__leon1201",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "ひびき",
+   "username": "hwhsjjse",
    "position": "",
    "role": ""
   }
