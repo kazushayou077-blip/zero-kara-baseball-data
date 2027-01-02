@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3026,
+ "members": 3027,
  "players": [
   {
    "name": "管理人",
@@ -15041,6 +15041,12 @@
    "name": "MATTHEW",
    "username": "matthew818890",
    "position": "セカンド",
+   "role": ""
+  },
+  {
+   "name": "hanashun66",
+   "username": "hanashun66",
+   "position": "",
    "role": ""
   }
  ],
