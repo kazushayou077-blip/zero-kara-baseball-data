@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3034,
+ "members": 3035,
  "players": [
   {
    "name": "管理人",
@@ -15070,6 +15070,12 @@
   {
    "name": "hiroto_09240",
    "username": "hiroto_09240",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "うりゅー",
+   "username": "1uryu_u291",
    "position": "",
    "role": ""
   }
