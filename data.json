@@ -1,6 +1,6 @@
 {
  "day": 1,
- "members": 3023,
+ "members": 3025,
  "players": [
   {
    "name": "管理人",
@@ -15028,6 +15028,12 @@
   {
    "name": "てぃ。",
    "username": "taii082726",
+   "position": "",
+   "role": ""
+  },
+  {
+   "name": "¥UWA",
+   "username": "yuwa2051",
    "position": "",
    "role": ""
   }
